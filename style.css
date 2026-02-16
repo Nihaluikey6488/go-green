@@ -634,7 +634,7 @@ footer .footer {
     }
 
     nav .nav {
-        padding: 10px 40px;
+        padding: 10px 20px;
 
     }
 
@@ -674,7 +674,9 @@ footer .footer {
     }
 
     section.page2 {
+      
         min-height: 3300px;
+          padding: 10px 15px;
     }
 
     .page2 .plant-grid {
@@ -682,7 +684,9 @@ footer .footer {
     }
 
     section.page3 {
+        margin-top: 70px;
         min-height: 1200px;
+        padding: 10px 15px;
     }
 
     .page3 .com-grid {
@@ -711,12 +715,12 @@ footer .footer {
     }
 
     .page4 .topmost {
-        padding: 10px 66px;
+        padding: 10px 15px;
     }
 
     .page4 {
 
-        min-height: 2750px;
+        min-height: 2180px;
     }
 
     .categrid {
@@ -728,6 +732,7 @@ footer .footer {
     }
 
     section.page5 {
+        padding: 10px 15px;
 
         min-height: 1850px;
     }
@@ -742,6 +747,9 @@ footer .footer {
 
     footer {
         min-height: 800px;
+        padding: 10px 15px;
+
+
     }
 
     footer .footer {
